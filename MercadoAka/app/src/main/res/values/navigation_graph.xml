@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.mercadofacil.HomeFragment"
+        android:label="Produtos">
+        <action
+            android:id="@+id/action_homeFragment_to_detalheFragment"
+            app:destination="@id/detalheFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/detalheFragment"
+        android:name="com.example.mercadofacil.DetalheFragment"
+        android:label="Detalhes do Produto">
+        <argument
+            android:name="nomeProduto"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/carrinhoFragment"
+        android:name="com.example.mercadofacil.CarrinhoFragment"
+        android:label="Carrinho" />
+</navigation>

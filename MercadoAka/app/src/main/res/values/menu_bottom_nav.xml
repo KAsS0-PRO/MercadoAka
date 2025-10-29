@@ -1,0 +1,10 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:title="Produtos"
+        android:icon="@android:drawable/ic_menu_sort_by_size" />
+    <item
+        android:id="@+id/carrinhoFragment"
+        android:title="Carrinho"
+        android:icon="@android:drawable/ic_menu_add" />
+</menu>
